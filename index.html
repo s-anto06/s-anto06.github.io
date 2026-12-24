@@ -4,121 +4,159 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sergio A. González · Portafolio</title>
-<meta name="description" content="Portafolio de Sergio González: análisis de datos con Power BI, DAX y SQL, y desarrollo de software.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<meta name="description" content="Portafolio de Sergio A. González: análisis de datos con Power BI, DAX y SQL, y desarrollo de software.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;600&family=JetBrains+Mono&display=swap" rel="stylesheet">
 <style>
-:root{
-  --fondo:#EDF1F3; --tinta:#13283B; --suave:#4D6173; --linea:#C9D3DA;
-  --datos:#F2B705; --codigo:#1F6F6B; --papel:#FFFFFF;
-}
+:root{color-scheme:light;--fondo:#F4F5F2;--caja:#fff;--tinta:#14181C;--suave:#535B63;--linea:#D5D9D6;--verde:#127A37;--arena:#CDB48A;--sobre:#fff}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--fondo:#14181C;--caja:#1E242A;--tinta:#E8ECEF;--suave:#A4ACB4;--linea:#333B43;--verde:#4ADE80;--sobre:#14181C}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--fondo);color:var(--tinta);
-  font-family:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;
-  line-height:1.6;font-size:1.0625rem}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--datos);outline-offset:3px}
-.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
-header.hero{padding:5rem 0 3.5rem}
-h1{font-size:clamp(2.6rem,8vw,5.2rem);line-height:1;font-weight:800;margin:0 0 1.25rem;letter-spacing:-.02em}
-.hero p{max-width:38rem;margin:0 0 1.75rem;color:var(--suave);font-size:1.2rem}
-.links{display:flex;flex-wrap:wrap;gap:.75rem}
-.links a{padding:.55rem 1rem;border:2px solid var(--tinta);border-radius:.4rem;text-decoration:none;font-weight:600}
-.links a:hover{background:var(--tinta);color:var(--fondo)}
-.dos{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;padding-bottom:3rem}
-.dos a{display:block;padding:1.5rem;background:var(--papel);text-decoration:none;border-top:8px solid var(--datos)}
-.dos a.dev{border-top-color:var(--codigo)}
-.dos h2{margin:0 0 .4rem;font-size:1.5rem}
-.dos span{color:var(--suave)}
-section{padding:3rem 0;border-top:1px solid var(--linea)}
-section h2{font-size:2rem;margin:0 0 .5rem;letter-spacing:-.01em}
-section>.wrap>p.intro{color:var(--suave);max-width:40rem;margin:0 0 2rem}
-.proy{background:var(--papel);padding:1.5rem;margin-bottom:1.25rem;border-left:8px solid var(--datos)}
-#desarrollo .proy{border-left-color:var(--codigo)}
-.proy h3{margin:0 0 .5rem;font-size:1.25rem}
-.proy p{margin:.25rem 0 .75rem;max-width:42rem}
-.proy img{display:block;width:100%;max-width:42rem;height:auto;margin:1rem 0;border:1px solid var(--linea)}
-.barras{margin:1rem 0 .25rem;max-width:30rem}
-.barras div{display:flex;align-items:center;gap:.75rem;margin:.4rem 0;font-size:.95rem}
-.barras b{display:block;height:1.1rem;background:var(--linea)}
-.barras .despues{background:var(--datos)}
-.herr{color:var(--suave);font-size:.95rem;margin:0}
-footer{padding:2.5rem 0 3rem;border-top:1px solid var(--linea);color:var(--suave);font-size:.95rem}
-@media (max-width:40rem){.dos{grid-template-columns:1fr}header.hero{padding-top:3rem}}
+body{margin:0;background:var(--fondo);color:var(--tinta);font:400 1.125rem/1.55 "Barlow Semi Condensed",system-ui,sans-serif}
+.w{max-width:64rem;margin:auto;padding:0 1.25rem}
+a{color:var(--verde)}
+:focus-visible{outline:3px solid var(--verde);outline-offset:3px}
+h1,h2,h3,h4{font-weight:600;line-height:1.15;margin:0}
+h1{font-size:clamp(2.8rem,9vw,5rem)}
+h2{font-size:2.2rem;margin-bottom:1.5rem}
+h2::after{content:"";display:block;width:3rem;height:3px;background:var(--arena);margin-top:.6rem}
+h3{font-size:1.6rem}
+h4{font-size:1.2rem;margin:1.5rem 0 .4rem}
+header{padding:4rem 0 3rem}
+header p{max-width:36rem;color:var(--suave);font-size:1.3rem}
+nav{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center}
+.btn{background:var(--verde);color:var(--sobre);padding:.6rem 1.1rem;border-radius:8px;text-decoration:none;font-weight:600}
+section{padding:3.5rem 0;border-top:1px solid var(--linea)}
+article{background:var(--caja);border:1px solid var(--linea);border-radius:10px;padding:clamp(1.1rem,4vw,2rem);margin-bottom:1.25rem}
+.meta,.tec,dd{font-family:"JetBrains Mono",monospace}
+.meta{color:var(--suave);font-size:.82rem;margin:.4rem 0 1rem}
+.tec{font-size:.8rem;color:var(--suave);border-top:1px solid var(--linea);padding-top:.9rem;margin:1.25rem 0 0}
+ul,ol{padding-left:1.2rem;margin:.4rem 0;max-width:46rem}
+li{margin:.3rem 0}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:1rem;margin:1.5rem 0;padding:1.1rem 0;border-block:1px solid var(--linea)}
+dl div{display:flex;flex-direction:column-reverse}
+dt{color:var(--suave);font-size:1rem}
+dd{margin:0;font-size:1.6rem;color:var(--verde)}
+.caps{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem;margin:1.25rem 0}
+figure{margin:0}
+img{display:block;max-width:100%;height:auto;border:1px solid var(--linea);border-radius:6px}
+figcaption{font-size:1rem;color:var(--suave);margin-top:.3rem}
+footer{border-top:1px solid var(--linea);padding:2rem 0 3rem;color:var(--suave)}
 </style>
 </head>
 <body>
-<header class="hero">
-  <div class="wrap">
-    <h1>Sergio A. González</h1>
-    <p>Analista de BI y datos, e ingeniero en sistemas. Convierto datos en dashboards y automatizo reportes con Power BI, DAX y SQL. También desarrollo software.</p>
-    <nav class="links" aria-label="Contacto">
-      <a href="https://github.com/s-anto06">GitHub</a>
-      <a href="https://www.linkedin.com/in/sergioagonzalez06">LinkedIn</a>
-      <a href="mailto:srg3225@gmail.com">Escribirme</a>
-    </nav>
-  </div>
+<header class="w">
+  <h1>Sergio A. González</h1>
+  <p>Analista de BI y datos, e ingeniero en sistemas computacionales. Construyo dashboards, automatizo reportes y desarrollo software. Veracruz, México.</p>
+  <nav aria-label="Principal">
+    <a class="btn" href="mailto:srg3225@gmail.com">Escribirme</a>
+    <a href="#datos">Análisis de datos</a>
+    <a href="#desarrollo">Desarrollo</a>
+    <a href="https://github.com/s-anto06">GitHub</a>
+    <a href="https://www.linkedin.com/in/sergioagonzalez06">LinkedIn</a>
+  </nav>
 </header>
 
 <main>
-  <div class="wrap">
-    <div class="dos">
-      <a href="#datos"><h2>Análisis de datos</h2><span>Dashboards, modelado y automatización de reportes</span></a>
-      <a class="dev" href="#desarrollo"><h2>Desarrollo de software</h2><span>Sitios web y automatización con código</span></a>
+<section id="datos"><div class="w">
+  <h2>Análisis de datos</h2>
+
+  <article>
+    <h3>Dengue en Veracruz (2020–2026)</h3>
+    <p class="meta">Proyecto personal. Datos al 11 de septiembre de 2026</p>
+    <p>Responde en qué municipios y momentos se concentra el mayor riesgo de dengue, para saber dónde priorizar la prevención.</p>
+    <dl>
+      <div><dt>casos probables y confirmados</dt><dd>78,649</dd></div>
+      <div><dt>municipios</dt><dd>212</dd></div>
+      <div><dt>defunciones (letalidad 0.26%)</dt><dd>206</dd></div>
+    </dl>
+    <h4>Cómo lo construí</h4>
+    <ol>
+      <li>Cargué en MySQL los datos abiertos de la Secretaría de Salud y la población del Censo 2020 de INEGI.</li>
+      <li>Limpié con SQL: fechas, claves de municipio y tipos de dato.</li>
+      <li>Armé un modelo en estrella en Power BI, con una tabla de hechos y sus dimensiones.</li>
+      <li>Escribí medidas DAX: incidencia por 100 mil habitantes, letalidad, variación anual y semáforo de riesgo.</li>
+    </ol>
+    <h4>Qué encontré</h4>
+    <ul>
+      <li>2023 fue el año del brote, con 31,738 casos; septiembre llegó a 9,872.</li>
+      <li>Córdoba tiene la incidencia más alta: 2,633 casos por cada 100 mil habitantes.</li>
+      <li>La letalidad ronda 1.2% después de los 60 años, contra menos de 0.4% en los demás grupos.</li>
+      <li>Al 11 de septiembre, 2026 acumulaba 29.3% menos casos que el mismo periodo de 2025.</li>
+    </ul>
+    <div class="caps">
+      <figure><img src="https://raw.githubusercontent.com/s-anto06/dashboard-dengue-veracruz/main/capturas/01_panorama_estatal.png" alt="Página de panorama estatal" loading="lazy"><figcaption>Panorama estatal: evolución mensual</figcaption></figure>
+      <figure><img src="https://raw.githubusercontent.com/s-anto06/dashboard-dengue-veracruz/main/capturas/02_municipios.png" alt="Página de municipios en riesgo" loading="lazy"><figcaption>Municipios en riesgo: mapa, ranking y semáforo</figcaption></figure>
+      <figure><img src="https://raw.githubusercontent.com/s-anto06/dashboard-dengue-veracruz/main/capturas/03_perfil_paciente.png" alt="Página de perfil del paciente" loading="lazy"><figcaption>Perfil del paciente: edad, sexo y gravedad</figcaption></figure>
     </div>
-  </div>
+    <a href="https://github.com/s-anto06/dashboard-dengue-veracruz">Ver repositorio en GitHub (.pbix, SQL y capturas)</a>
+    <p class="tec">Power BI, DAX, Power Query, MySQL, SQL</p>
+  </article>
 
-  <section id="datos">
-    <div class="wrap">
-      <h2>Análisis de datos</h2>
-      <p class="intro">Trabajo con Power BI (modelado y DAX), SQL Server y Excel avanzado para que los indicadores se midan igual en todos los reportes.</p>
+  <article>
+    <h3>Dashboards y reportes en Tenaris Tamsa</h3>
+    <p class="meta">Trainee de Industrial, Econ. &amp; Financial Plan-DIPS. Enero 2025 a enero 2026</p>
+    <dl>
+      <div><dt>dashboards en Power BI</dt><dd>3</dd></div>
+      <div><dt>indicadores (KPIs)</dt><dd>20+</dd></div>
+      <div><dt>plantas que los usan a nivel global</dt><dd>~8</dd></div>
+      <div><dt>preparación semanal (antes ~2 h)</dt><dd>40 min</dd></div>
+    </dl>
+    <ul>
+      <li>Los dashboards miden producción, calidad, desempeño y headcount.</li>
+      <li>Desarrollé más de 15 medidas DAX.</li>
+      <li>Automaticé alrededor de 20 reportes.</li>
+    </ul>
+    <p class="tec">Power BI, DAX, Power Query, Excel</p>
+  </article>
+</div></section>
 
-      <article class="proy">
-        <h3>Dengue en Veracruz (2020–2026)</h3>
-        <p>Dashboard de Power BI con datos abiertos de la Secretaría de Salud para ubicar en qué municipios y en qué momentos se concentra el mayor riesgo de dengue. Más de 78 mil casos analizados, cargados y limpiados en MySQL, con modelo en estrella y medidas DAX.</p>
-        <a href="https://github.com/s-anto06/dashboard-dengue-veracruz"><img src="https://raw.githubusercontent.com/s-anto06/dashboard-dengue-veracruz/main/capturas/00_portada.png" alt="Portada del dashboard Dengue en Veracruz: 78,649 casos, 212 municipios, 206 defunciones, de 2020 a 2026" loading="lazy"></a>
-        <p><a href="https://github.com/s-anto06/dashboard-dengue-veracruz">Ver repositorio en GitHub</a></p>
-        <p class="herr">Power BI · DAX · Power Query · MySQL · SQL</p>
-      </article>
+<section id="desarrollo"><div class="w">
+  <h2>Desarrollo de software</h2>
 
-      <article class="proy">
-        <h3>Automatización de reportes de producción</h3>
-        <p>Estandaricé y automaticé unos 20 reportes semanales con Power BI y Excel. El tiempo de preparación bajó 66%.</p>
-        <div class="barras" role="img" aria-label="Tiempo semanal de preparación: antes unas 2 horas, después 40 minutos">
-          <div><span style="width:3.5rem">Antes</span><b style="width:12rem"></b><span>~2 h</span></div>
-          <div><span style="width:3.5rem">Después</span><b class="despues" style="width:4rem"></b><span>40 min</span></div>
-        </div>
-        <p class="herr">Power BI · Excel · Power Query</p>
-      </article>
-    </div>
-  </section>
+  <!-- Para agregar un proyecto, copia un bloque <article> completo y pégalo aquí arriba de los demás. -->
 
-  <section id="desarrollo">
-    <div class="wrap">
-      <h2>Desarrollo de software</h2>
-      <p class="intro">Programo en C# (ASP.NET Core MVC), Python y PHP, y publico sitios web completos.</p>
+  <article>
+    <h3>Sistema de gestión académica para CECIM</h3>
+    <p class="meta">Freelance, 2026</p>
+    <ul>
+      <li>Sistema en Google Sheets y Apps Script que emite boletas y diplomas de forma automática.</li>
+      <li>El cierre de cada ciclo escolar, para unos 300 alumnos, pasó de 7.5 a 1.5 horas.</li>
+    </ul>
+    <p class="tec">Google Apps Script, Google Sheets</p>
+  </article>
 
-      <article class="proy">
-        <h3>Cuentos Guille</h3>
-        <p>Sitio web full-stack en PHP con cuentos publicados y más programados. Registró 1,239 visitas entre junio y octubre de 2026.</p>
-        <p><a href="https://cuentosguille.onlinewebshop.net">Visitar el sitio</a></p>
-        <p class="herr">PHP · HTML · CSS · JavaScript</p>
-      </article>
+  <article>
+    <h3>Cuentos Guille</h3>
+    <p class="meta">Freelance, 2026</p>
+    <ul>
+      <li>Sitio web full-stack en PHP, con cuentos publicados y otros programados para después.</li>
+      <li>Registró 1,239 visitas entre junio y octubre de 2026.</li>
+    </ul>
+    <a href="https://cuentosguille.onlinewebshop.net">Visitar el sitio</a>
+    <p class="tec">PHP, HTML, CSS, JavaScript</p>
+  </article>
 
-      <article class="proy">
-        <h3>Emisión automática de boletas y diplomas</h3>
-        <p>Con Google Sheets y Apps Script, el cierre de cada ciclo escolar para unos 300 alumnos pasó de 7.5 a 1.5 horas.</p>
-        <p class="herr">Google Apps Script · Google Sheets</p>
-      </article>
-    </div>
-  </section>
+  <article>
+    <h3>Página web de la escuela CECIM</h3>
+    <p class="meta">Enero a julio de 2024</p>
+    <p>Desarrollé la página de la escuela, además de colaborar en marketing digital y encargarme del mantenimiento de equipos.</p>
+  </article>
+</div></section>
+
+<section><div class="w">
+  <h2>Formación y herramientas</h2>
+  <h3>Ingeniería en Sistemas Computacionales</h3>
+  <p class="meta">Universidad Jean Piaget, 2022 a 2025. Titulado, promedio 9.97</p>
+  <ul>
+    <li>Datos: Power BI, DAX, Power Query, Excel, SQL y MySQL.</li>
+    <li>Desarrollo: C# (ASP.NET Core MVC), Java, Python, PHP, HTML5 y CSS.</li>
+    <li>Automatización: Power Apps, Power Automate y Google Apps Script.</li>
+    <li>Idiomas: español nativo e inglés B2.</li>
+  </ul>
+</div></section>
 </main>
 
-<footer>
-  <div class="wrap">Sergio A. González · Veracruz, México</div>
-</footer>
+<footer><div class="w">Sergio A. González · <a href="mailto:srg3225@gmail.com">srg3225@gmail.com</a></div></footer>
 </body>
 </html>
